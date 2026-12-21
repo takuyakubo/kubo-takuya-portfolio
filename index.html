@@ -200,6 +200,23 @@
             font-size: 0.95rem;
         }
 
+        .timeline-list {
+            margin-top: 12px;
+            padding-left: 1.2em;
+            color: var(--secondary-color);
+            line-height: 1.7;
+            font-size: 0.95rem;
+        }
+
+        .timeline-list li {
+            margin-bottom: 6px;
+        }
+
+        .timeline-list strong {
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
         .projects {
             margin-top: 16px;
             display: flex;
@@ -424,19 +441,19 @@
         <main>
             <section class="section fade-in">
                 <h2>About</h2>
-                <p class="intro-text">量子情報理論の研究者としてキャリアをスタートし、現在はAI・機械学習エキスパートとして活動しています。理論的基盤と実践的経験を組み合わせ、企業の技術革新と事業成長を支援しています。</p>
+                <p class="intro-text">量子情報理論の研究者としてキャリアをスタートし、現在はAI・機械学習エキスパートとして活動しています。理論的基盤と実践的経験を組み合わせ、企業のAI活用とシステム開発を支援しています。2025年に独立し、要件の整理からモデル開発、実装、引き渡しまでを手がけています。</p>
                 <div class="grid">
                     <div class="card">
                         <h3>学術背景</h3>
-                        <p>電気通信大学で博士号（Ph.D.）を取得。量子情報理論、情報幾何学、数理統計学を専門とし、国際会議での発表や論文執筆を通じて理論研究に従事。</p>
+                        <p>電気通信大学で博士（工学）を取得。量子情報理論、情報幾何学、数理統計学が専門。独立後も量子通信路符号化の研究を続け、2026年に論文の公開と学会発表を行った。</p>
                     </div>
                     <div class="card">
                         <h3>ビジネス実績</h3>
-                        <p>スタートアップから大企業まで幅広い環境でAIプロジェクトをリード。売上を立ち上げ期から3億円まで成長させた実績を持つ。</p>
+                        <p>スタートアップから大企業まで幅広い環境でAIプロジェクトをリード。前職ではAI開発部門の売上を立ち上げ期から3億円まで成長させた。独立後は製造、金融、建設などの業界で複数の企業を支援。</p>
                     </div>
                     <div class="card">
                         <h3>技術専門性</h3>
-                        <p>生成AI、LLM、RAG、エッジAI、MLOpsなど最新のAI技術に精通。理論から実装、運用まで一貫したソリューション提供が可能。</p>
+                        <p>生成AI、LLM、画像AIの開発から、AIエージェントを使った開発プロセスの設計まで対応。要件定義と、AIが書いたコードの検証に特に力を入れている。</p>
                     </div>
                 </div>
             </section>
@@ -446,16 +463,23 @@
                 <div class="timeline">
                     <div class="timeline-item">
                         <div class="timeline-header">
-                            <div class="timeline-title">フリーランス AI・機械学習コンサルタント</div>
+                            <div class="timeline-title">AIエンジニア・コンサルタント</div>
                             <div class="timeline-date">2025.02 - 現在</div>
                         </div>
-                        <div class="timeline-company">独立</div>
-                        <p class="timeline-description">AI・機械学習分野のアドバイザリーサービスを中心に、システム設計・構築支援を提供。企業の技術課題解決から実装まで幅広くサポート。</p>
+                        <div class="timeline-company">フリーランス</div>
+                        <p class="timeline-description">複数の企業に対し、技術アドバイザリーから要件定義、システム開発までを提供。</p>
+                        <ul class="timeline-list">
+                            <li><strong>画像AI</strong>：住宅・建築分野での画像生成、画像認識を使った機能の研究開発（塗り替えイメージの生成、写真や図面の解析など）</li>
+                            <li><strong>業務システム</strong>：業務のデジタル化、自動化に向けた要件定義、設計、開発</li>
+                            <li><strong>AI駆動開発</strong>：AIエージェントを取り入れた開発プロセスの設計と導入支援</li>
+                            <li><strong>アドバイザリー・講師</strong>：AI活用やデータ分析に関する助言、企業向けセミナー、勉強会の講師</li>
+                        </ul>
                         <div class="projects">
                             <span class="project-tag">技術アドバイザリー</span>
-                            <span class="project-tag">MLシステム設計</span>
-                            <span class="project-tag">アーキテクチャ構築</span>
-                            <span class="project-tag">技術コンサルティング</span>
+                            <span class="project-tag">要件定義</span>
+                            <span class="project-tag">画像生成・画像認識</span>
+                            <span class="project-tag">AI駆動開発</span>
+                            <span class="project-tag">セミナー・勉強会講師</span>
                         </div>
                     </div>
                     
@@ -520,10 +544,11 @@
                     <div class="skill-category">
                         <h3>AI・機械学習</h3>
                         <div class="skill-item">生成AI (GPT, Gemini, Claude)</div>
-                        <div class="skill-item">大規模言語モデル (LLM; Phi-4)</div>
+                        <div class="skill-item">大規模言語モデル (LLM)</div>
+                        <div class="skill-item">AIエージェント (Claude Code)</div>
                         <div class="skill-item">RAG (Retrieval-Augmented Generation)</div>
                         <div class="skill-item">自然言語処理, 音声言語処理</div>
-                        <div class="skill-item">画像処理 (YOLO, エッジAI)</div>
+                        <div class="skill-item">画像処理 (画像生成, セグメンテーション, YOLO, エッジAI)</div>
                         <div class="skill-item">統計的機械学習</div>
                         <div class="skill-item">MLOps</div>
                     </div>
@@ -532,9 +557,10 @@
                         <div class="skill-item">Python, C++</div>
                         <div class="skill-item">SQL</div>
                         <div class="skill-item">Docker</div>
-                        <div class="skill-item">AWS (EC2, S3, Lambda, Bedrock, Polly)</div>
+                        <div class="skill-item">AWS (EC2, S3, Lambda, SageMaker, Bedrock, Polly)</div>
                         <div class="skill-item">GCP (BigQuery)</div>
                         <div class="skill-item">Git</div>
+                        <div class="skill-item">形式検証 (Lean 4, TLA+)</div>
                     </div>
                     <div class="skill-category">
                         <h3>専門領域</h3>
@@ -545,7 +571,8 @@
                         <div class="skill-item">認知言語学</div>
                     </div>
                     <div class="skill-category">
-                        <h3>マネジメント</h3>
+                        <h3>上流工程・マネジメント</h3>
+                        <div class="skill-item">要件定義・要求管理</div>
                         <div class="skill-item">組織マネジメント</div>
                         <div class="skill-item">プロダクト開発</div>
                         <div class="skill-item">人材調達・育成</div>
@@ -558,8 +585,20 @@
                 <div class="publications">
                     <h3>学術論文</h3>
                     <div class="publication-item">
+                        <div class="publication-title"><a href="https://arxiv.org/abs/2611.07462" target="_blank">Information-Spectrum General Formulas for the Capacity Region of Classical-Quantum Multiple Access Channels</a></div>
+                        <div class="publication-details">Takuya Kubo, Hiroshi Nagaoka, arXiv:2611.07462, 2026（プレプリント）</div>
+                    </div>
+                    <div class="publication-item">
                         <div class="publication-title"><a href="https://globals.ieice.org/en_transactions/fundamentals/10.1587/transfun.E98.A.2376/_p" target="_blank">A Fundamental Inequality for Lower-Bounding the Error Probability for Classical and Classical-Quantum Multiple Access Channels and Its Applications</a></div>
                         <div class="publication-details">IEICE Transactions on Fundamentals, E98.A, no.12, pp. 2376-2383, 2015</div>
+                    </div>
+                </div>
+                
+                <div class="publications">
+                    <h3>国内学会</h3>
+                    <div class="publication-item">
+                        <div class="publication-title">漸近誤り確率0の場合における古典-量子多重アクセス通信路に対する情報スペクトル的一般公式</div>
+                        <div class="publication-details">久保卓也・長岡浩司, 第49回情報理論とその応用シンポジウム (SITA2026), 2026年12月 [<a href="slides/sita2026.pdf" target="_blank">発表資料 (PDF)</a>]</div>
                     </div>
                 </div>
                 
@@ -596,6 +635,22 @@
                     <div class="publication-item">
                         <div class="publication-title"><a href="https://zenn.dev/questlico/books/1f15d2e7053e6f" target="_blank">強化学習(基礎からPPOまでとGymnasiumの使い方)</a></div>
                         <div class="publication-details">Zenn Books - 強化学習の基礎からLLMの学習にも使われるPPOアルゴリズムまでを整理した教科書</div>
+                    </div>
+                </div>
+                
+                <div class="publications">
+                    <h3>記事（note）</h3>
+                    <div class="publication-item">
+                        <div class="publication-title"><a href="https://note.com/takuya_kubo_1986/n/ne876586f7b35" target="_blank">理解でお金をいただいている、という見方</a></div>
+                        <div class="publication-details">AIで実装が速くなっても残る、顧客の業務を理解する仕事について（2026年11月）</div>
+                    </div>
+                    <div class="publication-item">
+                        <div class="publication-title"><a href="https://note.com/takuya_kubo_1986/n/n7591d0d7c148" target="_blank">検証の地図</a></div>
+                        <div class="publication-details">AIが書いたコードの品質を保証する手法の整理（2026年12月）</div>
+                    </div>
+                    <div class="publication-item">
+                        <div class="publication-title"><a href="https://note.com/takuya_kubo_1986" target="_blank">記事一覧を見る</a></div>
+                        <div class="publication-details">2026年7月から毎週公開</div>
                     </div>
                 </div>
                 
